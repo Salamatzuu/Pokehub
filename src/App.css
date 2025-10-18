@@ -1,0 +1,20 @@
+/* Only keep what Tailwind does not provide and keyframes used in animation/modal */
+.modal-overlay {
+  background: rgba(255, 0, 0, 0.1);
+  backdrop-filter: blur(4px);
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+@keyframes wiggle {
+  0% { transform: rotate(-2deg) scale(1); }
+  25% { transform: rotate(2deg) scale(1.07); }
+  50% { transform: rotate(-2deg) scale(1.09); }
+  75% { transform: rotate(2deg) scale(1.07); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+.hide {
+  display: none !important;
+}
