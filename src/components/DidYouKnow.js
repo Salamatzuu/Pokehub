@@ -19,16 +19,16 @@ export default function DidYouKnow() {
   const nextFact = () => setIdx((idx + 1) % facts.length);
 
   return (
-    <AnimatedSection className="bg-gradient-to-r from-crimson to-cobalt rounded-2xl shadow-lg p-8 mt-8 mx-auto max-w-md text-center font-poppins">
-      <h3 className="font-bold text-xl mb-3 text-bg tracking-wide font-poppins">
+    <AnimatedSection className="bg-gradient-to-r from-crimson to-cobalt rounded-xl sm:rounded-2xl shadow-lg p-4 sm:p-6 md:p-8 mt-6 sm:mt-8 mx-auto max-w-sm sm:max-w-md text-center font-poppins">
+      <h3 className="font-bold text-lg sm:text-xl mb-2 sm:mb-3 text-bg tracking-wide font-poppins">
         Did You Know?
       </h3>
-      <div className="bg-bg text-crimson rounded-xl font-bold p-5 mb-4 font-poppins">
+      <div className="bg-bg text-crimson rounded-lg sm:rounded-xl font-bold p-3 sm:p-4 md:p-5 mb-3 sm:mb-4 font-poppins text-sm sm:text-base">
         {facts[idx]}
       </div>
       <button
         onClick={nextFact}
-        className="bg-crimson text-bg rounded-lg py-2 px-5 font-bold border-none font-poppins hover:bg-cobalt transition"
+        className="bg-crimson text-bg rounded-lg py-2 px-4 sm:px-5 font-bold border-none font-poppins hover:bg-cobalt transition text-sm sm:text-base"
       >
         Another Fact!
       </button>

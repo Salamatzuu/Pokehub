@@ -26,6 +26,17 @@ module.exports = {
       transitionTimingFunction: {
         bounce: "cubic-bezier(.68,-0.55,.27,1.55)",
       },
+      screens: {
+        'xs': '475px',
+      },
+      spacing: {
+        '18': '4.5rem',
+        '88': '22rem',
+      },
+      animation: {
+        'float': 'float 4s ease-in-out infinite',
+        'float-slow': 'float 6s ease-in-out infinite',
+      },
     },
   },
   plugins: [],

@@ -8,6 +8,7 @@
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-8px); }
 }
+
 @keyframes wiggle {
   0% { transform: rotate(-2deg) scale(1); }
   25% { transform: rotate(2deg) scale(1.07); }
@@ -15,6 +16,31 @@
   75% { transform: rotate(2deg) scale(1.07); }
   100% { transform: rotate(0deg) scale(1); }
 }
+
 .hide {
   display: none !important;
+}
+
+/* Mobile-specific improvements */
+@media (max-width: 640px) {
+  /* Reduced animation intensity on mobile for better performance */
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  /* Better touch targets */
+  button {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Improved modal on mobile */
+  .modal-overlay {
+    padding: 1rem;
+  }
+}
+
+/* Smooth transitions for responsive elements */
+.responsive-transition {
+  transition: all 0.3s ease-in-out;
 }

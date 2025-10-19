@@ -45,7 +45,7 @@ function App() {
       <PokeCards />
       <Packs />
       <LearnToPlay />
-      <section id="contact" className="py-20 flex flex-col items-center" style={{ background: "var(--color-tertiary)" }}>
+      <section id="contact" className="py-12 sm:py-16 md:py-20 flex flex-col items-center px-4" style={{ background: "var(--color-tertiary)" }}>
         <ContactForm />
       </section>
       <Footer />

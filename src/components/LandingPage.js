@@ -34,20 +34,20 @@ export default function LandingPage() {
         }}
       ></div>
 
-      <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-14 z-10">
+      <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-14 z-10">
         <motion.div
-          className="flex-1 text-center md:text-left"
+          className="flex-1 text-center md:text-left px-4"
           initial={{ opacity: 0, x: -40 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1, ease: 'easeOut' }}
         >
-          <h1 className="text-5xl md:text-6xl font-extrabold mb-6 tracking-tight leading-tight text-bg drop-shadow-xl font-poppins">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 tracking-tight leading-tight text-bg drop-shadow-xl font-poppins">
             Welcome to{' '}
             <span className="text-crimson drop-shadow-lg font-poppins">
               Dan's Pokehub
             </span>
           </h1>
-          <p className="text-xl md:text-2xl mb-8 font-normal text-bg drop-shadow font-poppins">
+          <p className="text-base sm:text-lg md:text-xl lg:text-2xl mb-8 font-normal text-bg drop-shadow font-poppins">
             Explore, collect, and trade your favorite Pokémon cards. Start your
             adventure and become a Pokémon Master!
           </p>
@@ -55,13 +55,13 @@ export default function LandingPage() {
           <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start mt-6">
             <button
               onClick={handleStartJourney}
-              className="px-8 py-3 rounded-full text-lg font-extrabold shadow-xl border-2 bg-gradient-to-r from-crimson to-cobalt text-bg border-cobalt hover:scale-105 transition"
+              className="px-6 sm:px-8 py-3 rounded-full text-base sm:text-lg font-extrabold shadow-xl border-2 bg-gradient-to-r from-crimson to-cobalt text-bg border-cobalt hover:scale-105 transition"
             >
               Start Your Journey
             </button>
             <button
               onClick={handleExplorePokemon}
-              className="px-8 py-3 rounded-full text-lg font-extrabold shadow-xl border-2 bg-bg text-crimson border-crimson hover:scale-105 transition"
+              className="px-6 sm:px-8 py-3 rounded-full text-base sm:text-lg font-extrabold shadow-xl border-2 bg-bg text-crimson border-crimson hover:scale-105 transition"
             >
               Explore Pokémon
             </button>
@@ -77,7 +77,7 @@ export default function LandingPage() {
           <motion.img
             src={pokemonLanding}
             alt="Pokémon landing animation"
-            className="w-80 h-80 shadow-2xl rounded-full object-cover border-8 border-crimson bg-bg animate-float"
+            className="w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 shadow-2xl rounded-full object-cover border-4 sm:border-6 md:border-8 border-crimson bg-bg animate-float"
             animate={{ y: [0, -16, 0] }}
             transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
           />
